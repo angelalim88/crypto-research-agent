@@ -1,0 +1,12 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+streamlit>=1.36.0
+langchain>=1.0.0,<2.0.0
+langchain-openai>=0.3.0,<1.0.0
+requests>=2.32.0
+pandas>=2.2.0
+pydantic>=2.8.0
+python-dotenv>=1.0.1
+feedparser>=6.0.11
+plotly>=5.24.0
+reportlab>=4.2.0
